@@ -20,15 +20,15 @@ Set `NEXT_PUBLIC_SITE_URL` (e.g. `https://lawanya.lk`) in production so share pr
 | Photos | `public/images/*.jpg` — replace a file with one of the **same name**; size and blur placeholder update automatically |
 | Photo alt text | `lib/images.ts` |
 | Colours, fonts, type scale | `app/globals.css` (the palette card colours are at the top) |
+| Client logos | `public/partners/*.jpg`, listed in `partners` in `lib/content.ts` |
 | Logo files | `public/brand/` (made from `logo_white.svg`), favicon `app/icon.svg`, share image `app/opengraph-image.png` |
 
 ### Placeholders to replace before launch
 
 Search `lib/content.ts` for `SAMPLE`:
 
-- **Photos** — every image in `public/images` is a free Pexels stock stand-in (see credits below), including `founder-portrait.jpg`.
+- **Photos** — `wedding-couple`, `wedding-traditional`, `wedding-reception`, `celebration` and `event-decor` are the studio's own wedding photos. Every other image in `public/images` is still a free Pexels stand-in (see credits below), including `founder-portrait.jpg`.
 - **Projects** — titles, categories and meta lines in `projects` (only "Film Reading · iTV" is real).
-- **Partner logos** — `partners` currently shows invented placeholder names.
 - **Social links** — `site.socials` point to `#`.
 
 The inquiry form needs no backend: it opens the visitor's email app or WhatsApp with the message pre-written
@@ -56,9 +56,6 @@ All sample photos are from [Pexels](https://www.pexels.com) (free to use; attrib
 
 | File | Pexels photo | Photographer |
 | --- | --- | --- |
-| wedding-couple.jpg | [30335822](https://www.pexels.com/photo/30335822/) | Eyyup Gürel |
-| wedding-reception.jpg | [10994594](https://www.pexels.com/photo/10994594/) | Tolga Aslanturk |
-| wedding-traditional.jpg | [11563688](https://www.pexels.com/photo/11563688/) | — |
 | destination-wedding.jpg | [2788494](https://www.pexels.com/photo/2788494/) | — |
 | concert-stage.jpg | [2263435](https://www.pexels.com/photo/2263435/) | Teddy Yang |
 | corporate-keynote.jpg | [9275222](https://www.pexels.com/photo/9275222/) | FreeStockPro |
@@ -73,7 +70,6 @@ All sample photos are from [Pexels](https://www.pexels.com) (free to use; attrib
 | music-video.jpg | [18421598](https://www.pexels.com/photo/18421598/) | Ezkol Arnak |
 | tv-studio.jpg | [7865064](https://www.pexels.com/photo/7865064/) | — |
 | podcast-mic.jpg | [27616685](https://www.pexels.com/photo/27616685/) | — |
-| celebration.jpg | [15964966](https://www.pexels.com/photo/15964966/) | Danik Prihodko |
 | founder-portrait.jpg | [15345390](https://www.pexels.com/photo/15345390/) | — (stand-in for Nisangi's portrait) |
 | kandy.jpg | [39797661](https://www.pexels.com/photo/39797661/) | Thilina Alagiyawanna |
 | graduation.jpg | [267885](https://www.pexels.com/photo/267885/) | — |
