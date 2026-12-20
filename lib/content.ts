@@ -274,19 +274,19 @@ export const projectsCopy = {
   closing: "Each project reflects our commitment to storytelling, detail, and emotional impact.",
 } as const;
 
-// SAMPLE: replace with real partner names/logos (drop SVGs in /public/partners and add a `logo` path).
+// Client logos live in /public/partners. Keep each file roughly the same visual weight.
 export const partners = [
-  { name: "Aurora", mark: "circle" },
-  { name: "Monarch & Co.", mark: "diamond" },
-  { name: "Lotus Hotels", mark: "petal" },
-  { name: "Summit Bank", mark: "peak" },
-  { name: "Nova Media", mark: "star" },
-  { name: "Cascade Tea", mark: "wave" },
-  { name: "Meridian", mark: "ring" },
-  { name: "Harbor Labs", mark: "square" },
+  { name: "ISSO Prawn Crazy", logo: "/partners/isso.jpg" },
+  { name: "Amma Erna Private Villa", logo: "/partners/amma-erna.jpg" },
+  { name: "Uncommon Homes", logo: "/partners/uncommon-homes.jpg" },
+  { name: "Sri Vijayas", logo: "/partners/sri-vijayas.jpg" },
+  { name: "Sree Muthukumaran Chettiar Jewellers", logo: "/partners/muthukumaran-jewellers.jpg" },
+  { name: "Seikoudou International Academy", logo: "/partners/seikoudou-academy.jpg" },
+  { name: "Seikoudou Creations", logo: "/partners/seikoudou-creations.jpg" },
+  { name: "Mainichi Japanese Language School", logo: "/partners/mainichi.jpg" },
 ] as const;
 
-export type PartnerMark = (typeof partners)[number]["mark"];
+export type Partner = (typeof partners)[number];
 
 export const partnersCopy = {
   title: "Brands we have partnered with",

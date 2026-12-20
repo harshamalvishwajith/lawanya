@@ -41,7 +41,11 @@ export type ImageAsset = {
 
 export const images = {
   "brand-activation": { src: brandActivation, alt: "Visitors inside an immersive installation of glowing LED screens" },
-  celebration: { src: celebration, alt: "Couple dancing under fairy lights, ringed by guests holding sparklers" },
+  celebration: {
+    src: celebration,
+    alt: "Groom lifting his bride on the dance floor as cheering guests crowd around",
+    focus: "50% 35%",
+  },
   "cinema-camera": { src: cinemaCamera, alt: "Rigged cinema camera with a cine lens, cage and top handle" },
   clapperboard: { src: clapperboard, alt: "Film slate on a bamboo mat, ready to mark the next take" },
   "concert-stage": { src: concertStage, alt: "Arena stage washed in teal light beams above a crowd" },
@@ -59,8 +63,8 @@ export const images = {
   "editing-suite": { src: editingSuite, alt: "Editor colour-grading footage at a dual-monitor editing desk" },
   "event-decor": {
     src: eventDecor,
-    alt: "Ballroom dressed with a hanging cherry-blossom installation and glowing orbs",
-    focus: "50% 35%",
+    alt: "Bride and groom on a white floral stage with arches, chandeliers and a Better Together neon sign",
+    focus: "50% 45%",
   },
   "film-set": { src: filmSet, alt: "Film crew working with a shoulder-rig camera in a dark studio" },
   // SAMPLE stand-in: replace with Nisangi's own portrait.
@@ -80,12 +84,20 @@ export const images = {
     focus: "50% 24%",
   },
   "tv-studio": { src: tvStudio, alt: "Television studio with pedestal cameras and a green-screen set" },
-  "wedding-couple": { src: weddingCouple, alt: "Bride and groom holding hands in a field at sunset" },
-  "wedding-reception": { src: weddingReception, alt: "Night wedding reception under fairy lights and festoon bulbs" },
+  "wedding-couple": {
+    src: weddingCouple,
+    alt: "Kandyan groom kissing his smiling bride on the cheek",
+    focus: "50% 30%",
+  },
+  "wedding-reception": {
+    src: weddingReception,
+    alt: "Bride arriving under a white floral arch, welcomed by traditional drummers and dancers",
+    focus: "40% 50%",
+  },
   "wedding-traditional": {
     src: weddingTraditional,
-    alt: "Sri Lankan bride in a Kandyan osariya and traditional jewellery",
-    focus: "50% 22%",
+    alt: "Kandyan groom kissing his bride's forehead on the poruwa under white flowers",
+    focus: "50% 40%",
   },
 } satisfies Record<string, ImageAsset>;
 
